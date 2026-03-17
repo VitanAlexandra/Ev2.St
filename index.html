@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joc Canvas: Galaxy Runner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div>
+        <h1>Galaxy Runner</h1>
+        <p>Folosiți ← → și Spațiu. Colectați cristale și evitați meteoriții.</p>
+      </div>
+      <div class="score-panel">
+        <div class="score">Scor: <span id="score">0</span></div>
+        <div class="lives">Vieți: <span id="lives">3</span></div>
+      </div>
+    </header>
+
+    <main class="game-container">
+      <canvas id="gameCanvas" width="900" height="500"></canvas>
+      <aside class="instructions">
+        <h2>Instrucțiuni</h2>
+        <ul>
+          <li>← / →: mișcă nava</li>
+          <li>Space: boost scurt</li>
+          <li>Colectează cristale (+10)</li>
+          <li>Evita meteoriții (pierzi viață)</li>
+        </ul>
+        <p class="hint">FPS: <span id="fps">0</span></p>
+      </aside>
+    </main>
+
+    <div class="buttons">
+      <button id="restartBtn">Reîncepe</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
